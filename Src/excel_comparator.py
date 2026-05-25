@@ -13,6 +13,7 @@ import sys
 import os
 from pathlib import Path
 from version import __version__ as VERSION
+
 class ExcelComparator:
     def __init__(self, file1_path, file2_path):
         """Initialize the comparator with two Excel files."""
