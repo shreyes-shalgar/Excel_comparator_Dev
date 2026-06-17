@@ -3,3 +3,4 @@
 *.xlsx
 *.pyc
 *.code-workspace
+.github/agents/*.md
